@@ -1,0 +1,40 @@
+
+
+.fruit-container{
+   display:flex;
+   flex-direction:column;
+   align-items:center;
+   justify-content:center;
+   height:100vh;
+   background-color: #f8f5f0;
+}
+
+.add-fruit{
+    color: Black;
+    margin-bottom:16px;
+}
+
+.addfruit{
+  padding: 5px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color:lavender ;
+  color: Black;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.input-box{
+   padding: 10px;
+   border-radius: 50px;
+   margin-bottom : 16px;
+   text-align:center;
+}
+
+.fruitlist{
+    margin-bottom:4px;
+}
+.addfruit:hover {
+  background-color: #9b8acb;
+}
